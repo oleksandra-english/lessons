@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review 1 — English Tenses (B1)</title>
+<style>
+:root{--ink:#202938;--muted:#657287;--line:#dce3ec;--bg:#f4f7fb;--blue:#2457a6;--green:#18794e;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,Arial,sans-serif}
+header{background:#17345f;color:white;padding:28px 18px}header div,main{max-width:900px;margin:auto}h1{font-size:clamp(24px,4vw,34px);line-height:1.2}header p{color:#dce8f8}main{padding:20px 14px 55px}
+section,.intro{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+h2{font-size:22px;margin:0 0 14px}h3{font-size:18px;color:#17345f;margin:18px 0 8px}.formula{background:#f1f5fb;padding:10px;border-radius:8px;margin:8px 0}
+.question{padding:12px 0;border-top:1px solid var(--line)}.opts{display:flex;flex-wrap:wrap;gap:8px}.opts label{border:1px solid var(--line);padding:6px 10px;border-radius:8px}
+input[type=text],textarea{width:100%;padding:10px;border:1px solid #bdc8d7;border-radius:8px;font:inherit;margin:3px 0}textarea{min-height:110px}
+button{background:var(--blue);color:white;border:0;border-radius:8px;padding:10px 14px;font-weight:600;cursor:pointer;margin:8px 5px 0 0}button.secondary{background:#e9eef6;color:#20334f}
+.feedback{font-size:14px;min-height:20px}.correct{color:var(--green)}.incorrect{color:var(--red)}.score{font-weight:700;margin-top:10px}
+li{margin:5px 0}footer{text-align:center;color:var(--muted);padding:20px}
+</style></head><body>
+<header><div><h1>Review 1: Present Simple / Present Continuous,<br>Past Simple / Past Continuous (B1)</h1><p>Grammar review · Interactive practice</p></div></header>
+<main><div class="intro"><b>How to use:</b> Read the grammar notes, complete the exercises and click <i>Check answers</i>. For writing and speaking tasks, type your answers in the fields or discuss them with your teacher.</div>
+<section><h2>🔵 1. PRESENT SIMPLE vs PRESENT CONTINUOUS</h2>
+<h3>✅ Present Simple</h3><b>Використання:</b><ol><li>Регулярні дії → <i>I work from home.</i></li><li>Факти / загальні істини → <i>Water boils at 100°C.</i></li><li>Розклад / графік → <i>The train leaves at 6 p.m.</i></li><li>Дієслова стану (know, like, believe, understand, want, need тощо) → <i>I know the answer.</i></li></ol>
+<div class="formula"><b>Формула:</b><br>I/You/We/They + V1<br>He/She/It + V-s</div>
+<h3>✅ Present Continuous</h3><b>Використання:</b><ol><li>Дія відбувається зараз → <i>I am working now.</i></li><li>Тимчасова ситуація → <i>I am living in Warsaw this year.</i></li><li>Зміни / розвиток → <i>Prices are increasing.</i></li><li>Заплановане майбутнє → <i>I am meeting her tomorrow.</i></li></ol>
+<div class="formula"><b>Формула:</b><br>am / is / are + V-ing</div></section>
+<section><h2>🟢 Практика — Present Tenses</h2><h3>A. Оберіть правильну форму</h3><div id="presentChoice"></div><button onclick="checkChoice('presentChoice')">Check answers</button><button class="secondary" onclick="resetChoice('presentChoice')">Reset</button><div id="presentChoiceScore" class="score"></div>
+<h3>B. Виправте помилки</h3><div id="presentFix"></div><button onclick="checkText('presentFix')">Check answers</button><button class="secondary" onclick="resetText('presentFix')">Reset</button><div id="presentFixScore" class="score"></div></section>
+<section><h2>🔴 2. PAST SIMPLE vs PAST CONTINUOUS</h2><h3>✅ Past Simple</h3><b>Використання:</b><ol><li>Завершена дія в минулому → <i>I finished the report yesterday.</i></li><li>Послідовність подій → <i>I woke up, took a shower and left.</i></li></ol><div class="formula"><b>Формула:</b><br>V2 / did + V1</div>
+<h3>✅ Past Continuous</h3><b>Використання:</b><ol><li>Тривала дія в конкретний момент → <i>I was sleeping at 2 a.m.</i></li><li>Фонова дія → <i>It was raining.</i></li><li>Перервана дія → <i>I was working when she called.</i></li></ol><div class="formula"><b>Формула:</b><br>was / were + V-ing</div></section>
+<section><h2>🟠 Практика — Past Tenses</h2><h3>A. Доповніть речення</h3><div id="pastFill"></div><button onclick="checkText('pastFill')">Check answers</button><button class="secondary" onclick="resetText('pastFill')">Reset</button><div id="pastFillScore" class="score"></div>
+<h3>B. Напишіть історію</h3><p>Напишіть коротку історію (8–10 речень), використовуючи:</p><ul><li>while</li><li>when</li><li>suddenly</li><li>at that moment</li></ul><textarea placeholder="Write your story here..."></textarea></section>
+<section><h2>🔥 MIXED TENSE PRACTICE — ЗМІШАНА ПРАКТИКА ЧАСІВ</h2><h3>A. Оберіть правильний час</h3><div id="mixedChoice"></div><button onclick="checkChoice('mixedChoice')">Check answers</button><button class="secondary" onclick="resetChoice('mixedChoice')">Reset</button><div id="mixedChoiceScore" class="score"></div>
+<h3>B. Виправте помилки (змішана практика)</h3><div id="mixedFix"></div><button onclick="checkText('mixedFix')">Check answers</button><button class="secondary" onclick="resetText('mixedFix')">Reset</button><div id="mixedFixScore" class="score"></div></section>
+<section><h2>🎯 Speaking — говоріння (на уроці)</h2><ol><li>What were you doing at this time yesterday?</li><li>What are you working on at the moment?</li><li>Describe a situation when something interrupted you.</li><li>How has your daily routine changed recently? <i>(Try to use Present Simple and Present Continuous.)</i></li><li>What do you usually do to relax?</li><li>Tell me about a time when you were working on something and something unexpected happened.</li><li>What is something you are doing differently this month compared with your usual routine?</li><li>Describe a typical day in your life and explain how it was different when you were a child.</li></ol></section>
+<footer>Review 1 · English Grammar · B1</footer></main>
+<script>
+const choices={
+presentChoice:[
+["She usually ___ (work / is working) late.","work","is working",0],
+["I ___ (read / am reading) an interesting book right now.","read","am reading",1],
+["The Earth ___ (moves / is moving) around the Sun.","moves","is moving",0],
+["Why ___ you ___ (laugh)?","do / laugh","are / laughing",1],
+["He ___ (doesn’t understand / isn’t understanding) the problem.","doesn’t understand","isn’t understanding",0],
+["We ___ (stay / are staying) in a hotel this week.","stay","are staying",1],
+["She ___ (has / is having) two sisters.","has","is having",0],
+["The train ___ (arrives / is arriving) at 8:15.","arrives","is arriving",0],
+["I ___ (think / am thinking) you’re right.","think","am thinking",0],
+["What ___ you usually ___ (do) after work?","do / do","are / doing",0]],
+mixedChoice:[
+["I ___ (live / am living) in this city, but this month I ___ (stay / am staying) with my friend.","live / am staying","am living / stay",0],
+["Yesterday I ___ (was walking / walked) home when I ___ (met / was meeting) an old friend.","was walking / met","walked / was meeting",0],
+["She ___ (is working / works) in London this month.","is working","works",0],
+["He usually ___ (takes / is taking) the bus, but today he ___ (walks / is walking) to work.","takes / is walking","is taking / walks",0],
+["He ___ (didn’t call / wasn’t calling) me yesterday.","didn’t call","wasn’t calling",0],
+["What ___ you ___ (do) when I ___ (called / was calling) you?","were / doing / called","did / do / was calling",0],
+["I usually ___ (cook / am cooking) at home, but this week I ___ (eat / am eating) out.","cook / am eating","am cooking / eat",0],
+["The train usually ___ (arrives / is arriving) at 6 p.m.","arrives","is arriving",0],
+["Look! It ___ (snows / is snowing).","snows","is snowing",1],
+["While they ___ (drove / were driving) home, they ___ (saw / were seeing) an accident.","were driving / saw","drove / were seeing",0]]};
+const texts={
+presentFix:[["She is knowing the answer.","She knows the answer."],["I am often going to the gym.","I often go to the gym."],["Look! It rains.","Look! It is raining."],["We are having a dog.","We have a dog."],["He work very hard.","He works very hard."]],
+pastFill:[["I ___ (walk) home when it suddenly ___ (start) to rain.","was walking","started"],["What ___ you ___ (do) at 9 p.m. yesterday?","were","doing"],["She ___ (not hear) the phone because she ___ (listen) to music.","didn’t hear","was listening"],["While we ___ (have) dinner, someone ___ (knock) on the door.","were having","knocked"],["They ___ (drive) to work when the accident ___ (happen).","were driving","happened"],["I ___ (see) him while I ___ (wait) for the bus.","saw","was waiting"],["He ___ (break) his leg while he ___ (play) football.","broke","was playing"],["We ___ (not watch) TV last night.","didn’t watch"],["She ___ (sleep) when I ___ (arrive).","was sleeping","arrived"],["What ___ (happen) while you ___ (work)?","happened","were working"]],
+mixedFix:[["She was knowing the answer.","She knew the answer."],["We didn’t went to the party.","We didn’t go to the party."],["I am work from home every day.","I work from home every day."],["He were sleeping when I called.","He was sleeping when I called."],["What were you do when I called?","What were you doing when I called?"],["She works now — please don't interrupt her.","She is working now — please don't interrupt her."],["They was watching TV when the lights went out.","They were watching TV when the lights went out."],["I am often going to the gym.","I often go to the gym."],["While I cooked dinner, my friend was arriving.","While I was cooking dinner, my friend arrived."],["He don't understand the question.","He doesn't understand the question."]]};
+function renderChoice(id){document.getElementById(id).innerHTML=choices[id].map((q,i)=>`<div class="question"><div>${i+1}. ${q[0]}</div><div class="opts"><label><input type="radio" name="${id}-${i}" value="0"> ${q[1]}</label><label><input type="radio" name="${id}-${i}" value="1"> ${q[2]}</label></div><div class="feedback" id="${id}-f${i}"></div></div>`).join("")}
+function renderText(id){document.getElementById(id).innerHTML=texts[id].map((q,i)=>`<div class="question"><div>${i+1}. ${q[0]}</div>${q.slice(1).map((_,j)=>`<input type="text" id="${id}-${i}-${j}" placeholder="Your answer...">`).join("")}<div class="feedback" id="${id}-f${i}"></div></div>`).join("")}
+function checkChoice(id){let n=0;choices[id].forEach((q,i)=>{let v=document.querySelector(`input[name="${id}-${i}"]:checked`),f=document.getElementById(`${id}-f${i}`),ok=v&&+v.value===q[3];if(ok)n++;f.textContent=ok?"Correct":v?"Try again":"Choose an answer";f.className="feedback "+(ok?"correct":"incorrect")});document.getElementById(id+"Score").textContent=`Score: ${n}/${choices[id].length}`}
+function resetChoice(id){document.querySelectorAll(`#${id} input[type=radio]`).forEach(x=>x.checked=false);document.querySelectorAll(`#${id} .feedback`).forEach(x=>x.textContent="");document.getElementById(id+"Score").textContent=""}
+function norm(s){return s.toLowerCase().replace(/[’']/g,"'").replace(/[.!?]/g,"").replace(/\s+/g," ").trim()}
+function checkText(id){let n=0;texts[id].forEach((q,i)=>{let ans=q.slice(1),els=ans.map((_,j)=>document.getElementById(`${id}-${i}-${j}`)),ok=els.every((e,j)=>norm(e.value)===norm(ans[j])),f=document.getElementById(`${id}-f${i}`);if(ok)n++;f.textContent=ok?"Correct":"Suggested answer: "+ans.join(" / ");f.className="feedback "+(ok?"correct":"incorrect")});document.getElementById(id+"Score").textContent=`Score: ${n}/${texts[id].length}`}
+function resetText(id){document.querySelectorAll(`#${id} input[type=text]`).forEach(x=>x.value="");document.querySelectorAll(`#${id} .feedback`).forEach(x=>x.textContent="");document.getElementById(id+"Score").textContent=""}
+Object.keys(choices).forEach(renderChoice);Object.keys(texts).forEach(renderText);
+</script></body></html>
