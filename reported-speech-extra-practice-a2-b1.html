@@ -129,14 +129,8 @@ const exercises = [
 ["Вони сказали, що ніколи не були в Іспанії.",["They said that they had never been to Spain."]],
 ["Мій колега попросив мене надіслати йому файл.",["My colleague asked me to send him the file."]]
 ]},
-{title:"Exercise 9. Complete the Dialogue",desc:"Перетворіть пряму мову на непряму. Заповніть пропуски.",type:"text",items:[
-["Yesterday, I met my friend Alex. He told me that he ___ (1) very tired because he ___ (2) a lot of work that week.",["was","had had"]],
-["He also said that he ___ (3) a new job and that he ___ (4) an interview the following day.",["had found","had got","had found;had got","had got;had found"]],
-["I asked him where he ___ (5) the interview.",["was having","would have"]],
-["He said that it ___ (6) in the city centre.",["was"]],
-["Then I asked him if he ___ (7) nervous.",["was"]],
-["He said that he ___ (8) a little worried but excited.",["was"]],
-["Before leaving, he asked me ___ (9) him luck.",["to wish"]]
+{title:"Exercise 9. Complete the Dialogue",desc:"Перетворіть пряму мову на непряму. Заповніть пропуски.",type:"writing",items:[
+["Yesterday, I met my friend Alex. He told me that he ___ (1) very tired because he ___ (2) a lot of work that week. He also said that he ___ (3) a new job and that he ___ (4) an interview the following day. I asked him where he ___ (5) the interview. He said that it ___ (6) in the city centre. Then I asked him if he ___ (7) nervous. He said that he ___ (8) a little worried but excited. Before leaving, he asked me ___ (9) him luck.",""]
 ]},
 {title:"Exercise 10. Mixed Practice — Report the Conversation",desc:"Прочитайте діалог і передайте його зміст у непрямій мові. Використовуйте різні конструкції: said, told, asked, asked someone to, told someone not to.",type:"writing",items:[
 ["Anna: “I'm flying to Spain tomorrow.”\nMark: “Have you booked your hotel?”\nAnna: “Yes, I've already booked it.”\nMark: “Where are you staying?”\nAnna: “I'm staying in a small hotel near the beach.”\nMark: “Don't forget your passport!”\nAnna: “Don't worry. I've put it in my bag.”\nMark: “Can you send me some photos?”\nAnna: “Of course! I'll send you some pictures next week.”", "Anna told Mark that...\n\nMark asked Anna if...\n\nAnna said that...\n\nMark asked her where...\n\n..."],
@@ -164,7 +158,7 @@ function render(){
     it[1].forEach((opt,oi)=>{const lab=document.createElement("label");lab.className="choice";const inp=document.createElement("input");inp.type="radio";inp.name="q"+ei+"_"+ii;inp.value=oi;lab.append(inp,document.createTextNode(String.fromCharCode(65+oi)+") "+opt));item.append(lab)});
     const fb=document.createElement("div");fb.className="feedback";fb.id="fb"+ei+"_"+ii;item.append(fb);
    }else if(ex.type==="writing"){
-    const ta=document.createElement("textarea");ta.className="answer";ta.placeholder=ei===9?"Write your reported conversation here...":ei===10?"Write your own sentence...":"Write your 8–10 sentence story here...";ta.rows=ei===9?8:ei===10?2:8;item.append(ta);
+    const ta=document.createElement("textarea");ta.className="answer";ta.placeholder=ei===8?"Complete all nine gaps in order.":ei===9?"Write your reported conversation here...":ei===10?"Write your own sentence...":"Write your 8–10 sentence story here...";ta.rows=ei===8?5:ei===9?8:ei===10?2:8;item.append(ta);
    }else{
     const inp=document.createElement("input");inp.className="answer";inp.type="text";inp.placeholder="Your answer...";inp.dataset.ei=ei;inp.dataset.ii=ii;item.append(inp);
     const fb=document.createElement("div");fb.className="feedback";fb.id="fb"+ei+"_"+ii;item.append(fb);
@@ -180,7 +174,8 @@ function render(){
   if(ex.type==="text"||ex.type==="choice"){
    const title=document.createElement("b");title.textContent="Answer key";key.append(title);
    const ol=document.createElement("ol");ex.items.forEach(it=>{const li=document.createElement("li");li.textContent=ex.type==="choice"?it[1][it[2]]:it[1][0];ol.append(li)});key.append(ol);
-  }else if(ei===9){key.textContent="Use the reporting structures from the dialogue: said that, asked if/whether, asked where, told her not to, reassured him that, and said that she would send the photos the following week."}
+  }else if(ei===8){key.innerHTML="<b>Possible answers:</b><ol><li>was</li><li>had had</li><li>had found / had got</li><li>had an / was having</li><li>was having / would have</li><li>was</li><li>was</li><li>was</li><li>to wish</li></ol>"}
+  else if(ei===9){key.textContent="Use the reporting structures from the dialogue: said that, asked if/whether, asked where, told her not to, reassured him that, and said that she would send the photos the following week."}
   else if(ei===10){key.textContent="Write your own complete reported-speech sentences. Check word order in reported questions, backshift, pronouns and time expressions."}
   else {key.textContent="Check that your story contains 8–10 sentences and includes all the required structures listed above. Pay attention to reported questions and commands."}
   sec.append(key);root.append(sec);
