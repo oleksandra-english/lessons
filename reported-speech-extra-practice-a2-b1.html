@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reported Speech — Extra Practice (A2–B1)</title>
+<style>
+:root{--ink:#202938;--muted:#657184;--line:#e2e7ef;--paper:#f5f7fb;--blue:#315fba;--blue2:#eaf0ff;--green:#18794e;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:30px 18px 24px}
+.wrap{max-width:900px;margin:auto}h1{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:0 0 8px}header p{margin:0;color:var(--muted)}
+main{padding:22px 14px 60px}.intro{background:var(--blue2);border-radius:14px;padding:14px 17px;margin-bottom:18px}
+section.exercise{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;margin:16px 0;box-shadow:0 2px 8px #1b2b4a08}
+h2{font-size:20px;margin:0 0 8px}h3{font-size:16px;margin:16px 0 8px}.instruction{color:var(--muted);margin:0 0 16px}
+.item{padding:13px 0;border-top:1px solid #edf0f5}.item:first-child{border-top:0}.prompt{margin:0 0 8px}
+input.answer,textarea.answer{width:100%;border:1px solid #cbd3df;border-radius:9px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}
+textarea.answer{min-height:94px;resize:vertical}.choice{display:flex;gap:9px;align-items:flex-start;margin:7px 0}.choice input{margin-top:6px}
+.feedback{font-size:14px;margin-top:6px;min-height:20px}.correct{color:var(--green)}.incorrect{color:var(--red)}.hint{color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+button{border:0;border-radius:9px;padding:10px 15px;font-weight:600;font-size:14px;cursor:pointer}
+.check{background:var(--blue);color:white}.secondary{background:#eef1f6;color:var(--ink)}button:hover{filter:brightness(.97)}
+.answer-key{display:none;background:#f4f7fc;border-radius:10px;padding:12px 14px;margin-top:12px;font-size:14px}
+.answer-key.show{display:block}.answer-key ol{padding-left:22px;margin:6px 0}.answer-key li{margin:5px 0}
+.progress{height:8px;background:#e8edf5;border-radius:99px;overflow:hidden;margin:10px 0 0}.progress span{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
+.small{font-size:13px;color:var(--muted)}.dialogue{background:#f8f9fc;border-radius:10px;padding:12px 14px;margin:12px 0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 15px 30px}
+@media(max-width:600px){section.exercise{padding:16px}header{padding:24px 16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>REPORTED SPEECH — EXTRA PRACTICE</h1><p>A2–B1 | Interactive practice</p></div></header>
+<main class="wrap">
+<div class="intro">Виконуйте вправи послідовно. У завданнях із короткими відповідями натискайте <b>Check answers</b>, щоб перевірити себе. Для письмових і творчих завдань можна відкрити приклади відповідей.</div>
+<div id="all-exercises"></div>
+</main>
+<footer>Reported Speech — Extra Practice (A2–B1)</footer>
+<script>
+const exercises = [
+{title:"Exercise 1. Change into Reported Speech",desc:"Перепишіть речення в непрямій мові. Звертайте увагу на зміну часів, займенників і обставин часу та місця.",type:"text",items:[
+["“I work in a small IT company.”",["He/She said (that) he/she worked in a small IT company.","She said that she worked in a small IT company."]],
+["“We are planning a trip to Italy.”",["They said (that) they were planning a trip to Italy."]],
+["“I have already booked the hotel.”",["He/She said (that) he/she had already booked the hotel."]],
+["“My brother bought a new laptop yesterday.”",["He/She said (that) his/her brother had bought a new laptop the day before."]],
+["“I will send you the photos tomorrow.”",["He/She said (that) he/she would send me the photos the next day."]],
+["“I can't come to the meeting today.”",["He/She said (that) he/she couldn't come to the meeting that day."]],
+["“I'm waiting for my friend outside.”",["He/She said (that) he/she was waiting for his/her friend outside."]],
+["“I've never tried Indian food.”",["He/She said (that) he/she had never tried Indian food."]],
+["“We moved to this city two years ago.”",["They said (that) they had moved to that city two years before."]],
+["“I'll help you with your English homework.”",["He/She said (that) he/she would help me with my English homework."]],
+["“I'm going to visit my grandparents next weekend.”",["He/She said (that) he/she was going to visit his/her grandparents the following weekend."]],
+["“I don't feel well today.”",["He/She said (that) he/she didn't feel well that day."]]
+]},
+{title:"Exercise 2. Choose the Correct Option",desc:"Оберіть правильний варіант.",type:"choice",items:[
+["She said she ___ in a bank.",["works","worked"],1],
+["He told me he ___ busy at that moment.",["is","was"],1],
+["They said they ___ the project.",["have finished","had finished"],1],
+["My friend said she ___ call me the next day.",["will","would"],1],
+["Tom told us he ___ a new car the day before.",["bought","had bought"],1],
+["She said she ___ drive.",["can't","couldn't"],1],
+["He explained that he ___ for a new job.",["was looking","is looking"],0],
+["They said they ___ in London for five years.",["lived","have lived"],0],
+["Anna told me she ___ horror films.",["didn't like","doesn't liked"],0],
+["He said he ___ Spain.",["had never visited","never has visited"],0]
+]},
+{title:"Exercise 3. Complete with SAY or TELL",desc:"Поставте SAY або TELL у правильну форму. Деякі речення потрібно доповнити об'єктом.",type:"text",items:[
+["My colleague ___ me that the meeting had been cancelled.",["told"]],
+["She ___ that she was going to be late.",["said"]],
+["He ___ us to wait outside.",["told"]],
+["What did your manager ___ about the new project?",["say"]],
+["My parents ___ me an interesting story about their childhood.",["told"]],
+["I called Kate and ___ her that I couldn't come.",["told"]],
+["He ___ he didn't know the answer.",["said"]],
+["The teacher ___ the students to open their books.",["told"]],
+["What did she ___ to you?",["say"]],
+["They ___ that they had enjoyed the concert.",["said"]]
+]},
+{title:"Exercise 4. Reported Questions",desc:"Перепишіть запитання в непрямій мові. Використовуйте слова в дужках.",type:"text",items:[
+["“Do you work from home?” (She asked me)",["She asked me if/whether I worked from home."]],
+["“Where did you buy this jacket?” (He asked her)",["He asked her where she had bought that jacket."]],
+["“Have you ever visited Germany?” (My friend asked me)",["My friend asked me if/whether I had ever visited Germany."]],
+["“Why are you learning English?” (The teacher asked him)",["The teacher asked him why he was learning English."]],
+["“Can you help me with this task?” (She asked me)",["She asked me if/whether I could help her with that task."]],
+["“When will you come back?” (He asked them)",["He asked them when they would come back."]],
+["“Are you waiting for someone?” (My colleague asked me)",["My colleague asked me if/whether I was waiting for someone."]],
+["“How long have you lived here?” (She asked him)",["She asked him how long he had lived there."]],
+["“Did you enjoy the party?” (I asked my friends)",["I asked my friends if/whether they had enjoyed the party."]],
+["“What are you going to do this weekend?” (He asked me)",["He asked me what I was going to do that weekend."]]
+]},
+{title:"Exercise 5. Commands and Requests",desc:"Перепишіть речення в непрямій мові. Використовуйте tell або ask.",type:"text",items:[
+["“Please send me the document.”",["He asked me to send him the document."]],
+["“Don't use your phone during the lesson.”",["She told me not to use my phone during the lesson."]],
+["“Call me when you arrive.”",["My friend told me to call him/her when I arrived."]],
+["“Please don't tell anyone about this.”",["He/She asked me not to tell anyone about that."]],
+["“Be careful when you cross the road.”",["My friend told me to be careful when I crossed the road."]],
+["“Don't forget to bring your passport.”",["He/She told me not to forget to bring my passport."]],
+["“Wait for me near the entrance, please.”",["He/She asked me to wait for him/her near the entrance."]],
+["“Please speak more slowly.”",["He/She asked me to speak more slowly."]],
+["“Don't spend all your money.”",["My friend told me not to spend all my money."]],
+["“Help me carry these bags, please.”",["He/She asked me to help him/her carry those bags."]]
+]},
+{title:"Exercise 6. Find and Correct the Mistakes",desc:"У кожному реченні є одна граматична помилка. Знайдіть її та перепишіть речення правильно.",type:"text",items:[
+["She said that she is very busy.",["She said that she was very busy."]],
+["He told that he needed more time.",["He said that he needed more time.","He told me that he needed more time."]],
+["My friend said me that she was moving.",["My friend told me that she was moving."]],
+["They said they will arrive the next day.",["They said they would arrive the next day."]],
+["She asked me where did I work.",["She asked me where I worked."]],
+["He asked if I was liked coffee.",["He asked if I liked coffee."]],
+["The teacher told us don't be late.",["The teacher told us not to be late."]],
+["My mother asked me to not forget my keys.",["My mother asked me not to forget my keys."]],
+["Tom said he has finished the report.",["Tom said he had finished the report."]],
+["She asked me what I was doing yesterday.",["She asked me what I had been doing the day before.","She asked me what I was doing the day before."]],
+["He told me that he had seen her tomorrow.",["He told me that he would see her the next day."]],
+["They asked where was the nearest supermarket.",["They asked where the nearest supermarket was."]]
+]},
+{title:"Exercise 7. Change the Time and Place Expressions",desc:"Замініть виділені слова так, як це зазвичай відбувається в непрямій мові.",type:"text",items:[
+["now",["then","at that moment"]],["tomorrow",["the next day","the following day"]],["yesterday",["the day before","the previous day"]],["here",["there"]],["this",["that"]],["today",["that day"]],["last week",["the week before","the previous week"]],["next month",["the following month","the next month"]],["tonight",["that night"]],["two days ago",["two days before"]]
+]},
+{title:"Exercise 8. Translate into English",desc:"Перекладіть речення, використовуючи Reported Speech.",type:"text",items:[
+["Вона сказала, що працює в міжнародній компанії.",["She said that she worked in an international company."]],
+["Він сказав, що вчора купив новий телефон.",["He said that he had bought a new phone the day before."]],
+["Вони сказали, що вже забронювали готель.",["They said that they had already booked the hotel."]],
+["Мій друг сказав, що не зможе прийти наступного дня.",["My friend said that he wouldn't be able to come the next day."]],
+["Вона запитала мене, чи подобається мені подорожувати.",["She asked me if/whether I liked travelling.","She asked me if/whether I liked to travel."]],
+["Він запитав, де я живу.",["He asked me where I lived."]],
+["Учитель попросив нас відкрити підручники.",["The teacher asked us to open our books."]],
+["Мама сказала мені не забувати про зустріч.",["My mother told me not to forget about the meeting."]],
+["Вона сказала, що зараз чекає на автобус.",["She said that she was waiting for the bus then.","She said that she was waiting for the bus at that moment."]],
+["Він запитав мене, чому я вивчаю англійську.",["He asked me why I was learning English."]],
+["Вони сказали, що ніколи не були в Іспанії.",["They said that they had never been to Spain."]],
+["Мій колега попросив мене надіслати йому файл.",["My colleague asked me to send him the file."]]
+]},
+{title:"Exercise 9. Complete the Dialogue",desc:"Перетворіть пряму мову на непряму. Заповніть пропуски.",type:"text",items:[
+["Yesterday, I met my friend Alex. He told me that he ___ (1) very tired because he ___ (2) a lot of work that week.",["was","had had"]],
+["He also said that he ___ (3) a new job and that he ___ (4) an interview the following day.",["had found","had got","had found;had got","had got;had found"]],
+["I asked him where he ___ (5) the interview.",["was having","would have"]],
+["He said that it ___ (6) in the city centre.",["was"]],
+["Then I asked him if he ___ (7) nervous.",["was"]],
+["He said that he ___ (8) a little worried but excited.",["was"]],
+["Before leaving, he asked me ___ (9) him luck.",["to wish"]]
+]},
+{title:"Exercise 10. Mixed Practice — Report the Conversation",desc:"Прочитайте діалог і передайте його зміст у непрямій мові. Використовуйте різні конструкції: said, told, asked, asked someone to, told someone not to.",type:"writing",items:[
+["Anna: “I'm flying to Spain tomorrow.”\nMark: “Have you booked your hotel?”\nAnna: “Yes, I've already booked it.”\nMark: “Where are you staying?”\nAnna: “I'm staying in a small hotel near the beach.”\nMark: “Don't forget your passport!”\nAnna: “Don't worry. I've put it in my bag.”\nMark: “Can you send me some photos?”\nAnna: “Of course! I'll send you some pictures next week.”", "Anna told Mark that...\n\nMark asked Anna if...\n\nAnna said that...\n\nMark asked her where...\n\n..."],
+]},
+{title:"Exercise 11. Make Your Own Sentences",desc:"Передайте інформацію в непрямій мові. Для кожного пункту придумайте власне продовження.",type:"writing",items:[
+["Your friend told you that...",""],["Your colleague said that...",""],["Your teacher asked you if...",""],["Your parents told you not to...",""],["Someone asked you where...",""],["Your friend asked you to...",""],["Your manager said that...",""],["Someone told you they had...",""]
+]},
+{title:"Exercise 12. Speaking Challenge",desc:"Уявіть, що ви розмовляли з людиною, яка повернулася з подорожі, змінила роботу або переїхала в інше місто.\n\nРозкажіть коротку розповідь (8–10 речень) про вашу розмову.\n\nВикористайте щонайменше:\n- 2 речення з said;\n- 2 речення з told;\n- 2 непрямі питання з asked;\n- 1 прохання або наказ;\n- 2 різні форми backshift.",type:"writing",items:[
+["Useful phrases:\n- He / She told me that...\n- He / She explained that...\n- I asked him / her if...\n- I wanted to know why...\n- He / She asked me to...\n- He / She told me not to...\n- According to him / her...",""]
+]}
+];
+const root=document.getElementById("all-exercises");
+function norm(s){return s.toLowerCase().replace(/[“”"’']/g,"").replace(/[.,!?;:]/g,"").replace(/\s+/g," ").trim()}
+function render(){
+ exercises.forEach((ex,ei)=>{
+  const sec=document.createElement("section");sec.className="exercise";
+  const h=document.createElement("h2");h.textContent=ex.title;sec.append(h);
+  const d=document.createElement("p");d.className="instruction";d.textContent=ex.desc;sec.append(d);
+  if(ei===4){const note=document.createElement("p");note.className="small";note.textContent="Початок речення для кожного пункту: He told me... / She asked me... / My friend told us... / The teacher asked the students...";sec.append(note)}
+  if(ei===9){const lab=document.createElement("b");lab.textContent="At the airport";sec.append(lab);const dia=document.createElement("div");dia.className="dialogue";dia.textContent=ex.items[0][0];sec.append(dia);const start=document.createElement("p");start.textContent="Початок:";sec.append(start)}
+  ex.items.forEach((it,ii)=>{
+   const item=document.createElement("div");item.className="item";
+   const p=document.createElement("p");p.className="prompt";p.textContent=(ex.type==="writing"&&ei===9)?"Передайте зміст діалогу в непрямій мові:":(ex.type==="writing"&&ei===11)?"":(ei===8?it[0]:((ii+1)+". "+it[0]));item.append(p);
+   if(ex.type==="choice"){
+    it[1].forEach((opt,oi)=>{const lab=document.createElement("label");lab.className="choice";const inp=document.createElement("input");inp.type="radio";inp.name="q"+ei+"_"+ii;inp.value=oi;lab.append(inp,document.createTextNode(String.fromCharCode(65+oi)+") "+opt));item.append(lab)});
+    const fb=document.createElement("div");fb.className="feedback";fb.id="fb"+ei+"_"+ii;item.append(fb);
+   }else if(ex.type==="writing"){
+    const ta=document.createElement("textarea");ta.className="answer";ta.placeholder=ei===9?"Write your reported conversation here...":ei===10?"Write your own sentence...":"Write your 8–10 sentence story here...";ta.rows=ei===9?8:ei===10?2:8;item.append(ta);
+   }else{
+    const inp=document.createElement("input");inp.className="answer";inp.type="text";inp.placeholder="Your answer...";inp.dataset.ei=ei;inp.dataset.ii=ii;item.append(inp);
+    const fb=document.createElement("div");fb.className="feedback";fb.id="fb"+ei+"_"+ii;item.append(fb);
+   }
+   sec.append(item);
+  });
+  const actions=document.createElement("div");actions.className="actions";
+  if(ex.type==="choice"){const b=document.createElement("button");b.className="check";b.textContent="Check answers";b.onclick=()=>checkChoice(ei,ex);actions.append(b)}
+  if(ex.type==="text"){const b=document.createElement("button");b.className="check";b.textContent="Check answers";b.onclick=()=>checkText(ei,ex);actions.append(b)}
+  if(ex.type==="writing"){const b=document.createElement("button");b.className="secondary";b.textContent="Show sample / guidance";b.onclick=()=>key.classList.toggle("show");actions.append(b)}
+  const reset=document.createElement("button");reset.className="secondary";reset.textContent="Clear answers";reset.onclick=()=>{sec.querySelectorAll("input.answer,textarea.answer").forEach(x=>x.value="");sec.querySelectorAll('input[type="radio"]').forEach(x=>x.checked=false);sec.querySelectorAll(".feedback").forEach(x=>x.textContent="")};actions.append(reset);sec.append(actions);
+  const key=document.createElement("div");key.className="answer-key";
+  if(ex.type==="text"||ex.type==="choice"){
+   const title=document.createElement("b");title.textContent="Answer key";key.append(title);
+   const ol=document.createElement("ol");ex.items.forEach(it=>{const li=document.createElement("li");li.textContent=ex.type==="choice"?it[1][it[2]]:it[1][0];ol.append(li)});key.append(ol);
+  }else if(ei===9){key.textContent="Use the reporting structures from the dialogue: said that, asked if/whether, asked where, told her not to, reassured him that, and said that she would send the photos the following week."}
+  else if(ei===10){key.textContent="Write your own complete reported-speech sentences. Check word order in reported questions, backshift, pronouns and time expressions."}
+  else {key.textContent="Check that your story contains 8–10 sentences and includes all the required structures listed above. Pay attention to reported questions and commands."}
+  sec.append(key);root.append(sec);
+ });
+}
+function checkChoice(ei,ex){let score=0;ex.items.forEach((it,i)=>{const sel=document.querySelector('input[name="q'+ei+'_'+i+'"]:checked');const fb=document.getElementById("fb"+ei+"_"+i);if(sel&&Number(sel.value)===it[2]){fb.textContent="Correct";fb.className="feedback correct";score++}else{fb.textContent=sel?"Try again.":"Choose an answer.";fb.className="feedback incorrect"}});const b=document.querySelectorAll("section.exercise")[ei].querySelector(".check");b.textContent="Score: "+score+" / "+ex.items.length}
+function checkText(ei,ex){let score=0;ex.items.forEach((it,i)=>{const inp=document.querySelector('input[data-ei="'+ei+'"][data-ii="'+i+'"]');const fb=document.getElementById("fb"+ei+"_"+i);const val=norm(inp.value);const accepted=it[1].some(a=>norm(a)===val)||it[1].some(a=>a.split(";").some(v=>norm(v)===val));if(accepted){fb.textContent="Correct";fb.className="feedback correct";score++}else{fb.textContent=inp.value.trim()?"Check the word order, tense and pronouns. You can open Answer key.":"Enter an answer first.";fb.className="feedback incorrect"}});const b=document.querySelectorAll("section.exercise")[ei].querySelector(".check");b.textContent="Score: "+score+" / "+ex.items.length}
+render();
+</script>
+</body></html>
