@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modal Verbs B1 — In-Class Practice</title>
+<style>
+:root{--ink:#20283a;--muted:#667085;--line:#e5e9f0;--bg:#f5f7fb;--purple:#6558c9;--pale:#f0efff;--green:#18794e;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#272c50,#5c54a6);color:white;padding:42px 20px 34px}header .wrap,main{max-width:900px;margin:auto}header p{opacity:.85;margin:8px 0 0}h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:0}main{padding:26px 16px 60px}.intro{color:var(--muted);margin:0 0 20px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 5px 18px #20283a08}.card h2{margin:0 0 4px;font-size:22px}.sub{color:var(--muted);margin:0 0 20px}.q{padding:16px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}.prompt{font-weight:650;margin:0 0 10px}.options{display:grid;gap:8px}.option{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}.option:has(input:checked){border-color:var(--purple);background:var(--pale)}input[type=radio]{accent-color:var(--purple);margin-top:5px}.feedback{font-size:14px;margin-top:8px;min-height:20px}.good{color:var(--green)}.bad{color:var(--red)}button{border:0;border-radius:10px;padding:11px 16px;background:var(--purple);color:white;font-weight:650;cursor:pointer;font-size:15px}button.secondary{background:#eeeff5;color:var(--ink)}button:hover{filter:brightness(.96)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.score{font-weight:700;margin-left:auto;color:var(--purple)}.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.text-answer{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit;margin-top:6px}.text-answer:focus{outline:2px solid #c8c3ff;border-color:var(--purple)}.answer{display:none;background:#f4f8f5;border-left:3px solid var(--green);padding:10px 13px;border-radius:7px;margin-top:9px;font-size:14px}.answer.show{display:block}.pill{display:inline-block;background:var(--pale);color:#5145a8;padding:3px 9px;border-radius:99px;font-size:12px;font-weight:700;margin-bottom:9px}.challenge{background:#faf9ff;border:1px solid #e6e3ff;border-radius:12px;padding:15px;margin-top:18px}.challenge h3{margin:0 0 7px;font-size:17px}.tip{color:var(--muted);font-size:14px}.speaking{background:#fafbff;border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0}.speaking h3{margin:0 0 7px}.speaking ul{margin:6px 0 0;padding-left:21px}.word{font-family:ui-monospace,monospace;background:#f0f1f5;padding:2px 5px;border-radius:5px}.footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+@media(max-width:600px){.card{padding:18px 15px}header{padding:32px 18px}.score{margin-left:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="pill" style="background:#ffffff24;color:white">B1 · IN-CLASS PRACTICE</div><h1>Modal Verbs</h1><p>Choose, correct, explain and use modal verbs in real-life situations.</p></div></header>
+<main>
+<p class="intro">Complete the interactive tasks below. For speaking activities, discuss your answers with your teacher and try to explain your choices.</p>
+
+<section class="card" id="ex1">
+<h2>Exercise 1 — Choose the Best Modal</h2><p class="sub">Choose the best option. Then explain why it fits the context.</p>
+<div id="mcq"></div><div class="actions"><button onclick="checkMCQ()">Check answers</button><button class="secondary" onclick="resetMCQ()">Try again</button><span class="score" id="score1"></span></div>
+</section>
+
+<section class="card" id="ex2">
+<h2>Exercise 2 — Must, Have To or Should?</h2><p class="sub">Complete each sentence with <span class="word">must</span>, <span class="word">have to</span> or <span class="word">should</span>. Think about whether it is a personal obligation, an external rule or advice.</p>
+<div id="mustHave"></div><div class="actions"><button onclick="checkMust()">Check answers</button><button class="secondary" onclick="showMust()">Show suggested answers</button><button class="secondary" onclick="resetMust()">Clear</button></div><div class="feedback" id="score2"></div>
+<div class="challenge"><h3>Discuss</h3><p><b>MUST</b> → personal feeling / strong obligation</p><p><b>HAVE TO</b> → external rule / situation</p><p><b>SHOULD</b> → advice</p><p>For each sentence, explain which meaning it expresses. Can you think of a different context that would allow you to use another modal?</p></div>
+<div class="challenge"><h3>Challenge — Change the context</h3><p>Change the context of one sentence so that <b>must</b> can be replaced with <b>have to</b>, or vice versa.</p><p><b>I must call her.</b> → I feel that I really need to call her.</p><p><b>I have to call her.</b> → She is my manager and she asked me to call her.</p><textarea class="text-answer" rows="3" placeholder="Write your own two examples..."></textarea></div>
+</section>
+
+<section class="card" id="ex3">
+<h2>Exercise 3 — Fix It & Explain It</h2><p class="sub">Each sentence contains one mistake. Rewrite it correctly. Then explain the grammar rule in English.</p>
+<div id="fixes"></div><div class="actions"><button onclick="showFixes()">Show suggested corrections</button><button class="secondary" onclick="resetFixes()">Clear answers</button></div>
+<div class="challenge"><h3>Explain the rules in English</h3><ul><li>After a modal verb, we use...</li><li>For questions with <b>have to</b>, we use...</li><li><b>Mustn't</b> means...</li></ul><textarea class="text-answer" rows="4" placeholder="Explain the rules in your own words..."></textarea></div>
+</section>
+
+<section class="card" id="ex4">
+<h2>Exercise 4 — What Would You Do?</h2><p class="sub">Make your own decisions. Give 2–3 suggestions or recommendations and use different modal verbs.</p>
+<div class="speaking"><span class="pill">Situation 1</span><h3>Your friend</h3><p>Your friend sleeps only 5 hours a night, works 10 hours a day, drinks a lot of coffee and feels tired all the time.</p><b>What should they do?</b><p class="tip">Try to use: should · shouldn't · might · don't have to</p><textarea class="text-answer" rows="3" placeholder="Your advice..."></textarea></div>
+<div class="speaking"><span class="pill">Situation 2</span><h3>First day at work</h3><p>Tomorrow is your first day at a new job. Think about what you have to do, what you should do, what you can do and what you might be worried about.</p><b>Speak for about 1 minute or write 3–4 sentences.</b><textarea class="text-answer" rows="3" placeholder="Your answer..."></textarea></div>
+<div class="speaking"><span class="pill">Situation 3</span><h3>Bad weather</h3><p>You are planning a trip tomorrow, but the weather forecast is uncertain.</p><b>What should you do?</b><p class="tip">Use at least 3 different modal verbs.</p><textarea class="text-answer" rows="3" placeholder="Your decision and reasons..."></textarea></div>
+</section>
+
+<section class="card" id="ex5">
+<h2>Exercise 5 — Agree or Disagree?</h2><p class="sub">Give your opinion and explain it. Try to use at least 2 modal verbs in each answer.</p>
+<div id="opinions"></div>
+<div class="challenge"><h3>Useful language</h3><p>I agree because people should...<br>I disagree because people don't have to...<br>I think people should...<br>In my opinion, people shouldn't...<br>People might...<br>You don't necessarily have to...</p></div>
+</section>
+<div class="footer">Modal Verbs B1 · Interactive in-class practice</div>
+</main>
+<script>
+const mcqs=[
+["My train leaves in 10 minutes. I _______ leave now.",["should","have to","might"],1,"The train schedule creates an external necessity: I have to leave now."],
+["You look exhausted. You _______ take a break.",["should","mustn't","may"],0,"Should is used to give advice."],
+["My company doesn't allow employees to use their phones during meetings. You _______ use your phone during meetings.",["don't have to","mustn't","might not"],1,"Mustn't expresses prohibition."],
+["I'm not sure if Anna will come tonight. She _______ be busy.",["must","might","has to"],1,"Might expresses possibility or uncertainty."],
+["I know how to cook, so I _______ make dinner tonight.",["can","must","should"],0,"Can expresses ability."],
+["The hotel says that all guests need to show their passports. Guests _______ show their passports.",["have to","can","might"],0,"Have to expresses an external requirement."],
+["I really want to finish this book today. I _______ finish it tonight.",["must","have to","may"],0,"Must expresses a strong personal intention or feeling of obligation."],
+["_______ I borrow your pen, please?",["Must","May","Should"],1,"May is a polite way to ask for permission."],
+["You _______ bring anything to the party. We already have everything.",["mustn't","don't have to","shouldn't"],1,"Don't have to means there is no necessity."],
+["Look at those dark clouds. It _______ rain.",["might","has to","mustn't"],0,"Might expresses a possibility based on what you can see."]
+];
+const mcq=document.getElementById('mcq');
+mcqs.forEach((q,i)=>{mcq.insertAdjacentHTML('beforeend',`<div class="q"><p class="prompt">${i+1}. ${q[0]}</p><div class="options">${q[1].map((o,j)=>`<label class="option"><input type="radio" name="m${i}" value="${j}"><span>${String.fromCharCode(97+j)}) ${o}</span></label>`).join('')}</div><div class="feedback" id="mf${i}"></div></div>`)});
+function checkMCQ(){let n=0;mcqs.forEach((q,i)=>{let v=document.querySelector('input[name="m'+i+'"]:checked');let f=document.getElementById('mf'+i);if(v&&+v.value===q[2]){n++;f.className='feedback good';f.textContent='Correct. '+q[3]}else{f.className='feedback bad';f.textContent='Suggested answer: '+q[1][q[2]]+'. '+q[3]}});document.getElementById('score1').textContent='Score: '+n+'/10'}
+function resetMCQ(){document.querySelectorAll('#mcq input').forEach(x=>x.checked=false);document.querySelectorAll('#mcq .feedback').forEach(x=>x.textContent='');document.getElementById('score1').textContent=''}
+const musts=[
+["My boss says I ______ work this Saturday.","have to","External requirement from the boss."],
+["I ______ call my friend. I haven't spoken to her for months.","should","A suggestion or something advisable."],
+["You look sick. You ______ see a doctor.","should","Advice."],
+["We ______ wear a uniform at this school. It's a school rule.","have to","An external school rule."],
+["I ______ remember to buy a birthday present for my sister. Her birthday is tomorrow.","must","A strong personal feeling/obligation."],
+["You ______ be more careful when you drive.","should","Advice."],
+["Employees ______ wear an ID badge in this building.","have to","An external workplace rule."],
+["I ______ finish this today. I personally think it's very important.","must","A strong personal feeling of obligation."]
+];
+const mustBox=document.getElementById('mustHave');
+musts.forEach((q,i)=>mustBox.insertAdjacentHTML('beforeend',`<div class="q"><p class="prompt">${i+1}. ${q[0]}</p><input class="text-answer" id="must${i}" placeholder="Your answer"><div class="feedback" id="mustf${i}"></div></div>`));
+function norm(s){return s.toLowerCase().trim().replace(/[.!?]/g,'').replace(/\s+/g,' ')}
+function checkMust(){let n=0;musts.forEach((q,i)=>{let v=norm(document.getElementById('must'+i).value),f=document.getElementById('mustf'+i);if(v===q[1]){n++;f.className='feedback good';f.textContent='Correct. '+q[2]}else{f.className='feedback bad';f.textContent='Suggested answer: '+q[1]+'. '+q[2]}});document.getElementById('score2').textContent='Correct: '+n+'/8'}
+function showMust(){musts.forEach((q,i)=>{document.getElementById('must'+i).value=q[1];document.getElementById('mustf'+i).className='feedback good';document.getElementById('mustf'+i).textContent=q[2]})}
+function resetMust(){musts.forEach((q,i)=>{document.getElementById('must'+i).value='';document.getElementById('mustf'+i).textContent='' });document.getElementById('score2').textContent=''}
+const fixes=[
+["He cans speak three languages.","He can speak three languages.","Modal verbs do not take -s in the third person singular."],
+["You don't must pay for this.","You mustn't pay for this. / You don't have to pay for this.","Mustn't means prohibition; don't have to means no necessity. Choose according to the intended meaning."],
+["She should to talk to him.","She should talk to him.","A modal verb is followed by the bare infinitive (without to)."],
+["Do you must wear a uniform?","Do you have to wear a uniform?","Questions with have to use do/does + subject + have to."],
+["I have to working tomorrow.","I have to work tomorrow.","Have to is followed by the base form of the verb."],
+["She mights be late.","She might be late.","Modal verbs do not take -s in the third person singular."],
+["You don't have to to come early.","You don't have to come early.","Have to is followed by the base form; do not add another to before the verb."],
+["I am can swim very well.","I can swim very well.","Do not use be before a modal verb."]
+];
+const fixBox=document.getElementById('fixes');
+fixes.forEach((q,i)=>fixBox.insertAdjacentHTML('beforeend',`<div class="q"><p class="prompt">${i+1}. ${q[0]}</p><input class="text-answer" id="fix${i}" placeholder="Write the corrected sentence"><div class="answer" id="fixa${i}"><b>Suggested correction:</b> ${q[1]}<br><b>Rule:</b> ${q[2]}</div></div>`));
+function showFixes(){fixes.forEach((q,i)=>document.getElementById('fixa'+i).classList.add('show'))}
+function resetFixes(){fixes.forEach((q,i)=>{document.getElementById('fix'+i).value='';document.getElementById('fixa'+i).classList.remove('show')})}
+const topics=["Students should have homework every day.","People should always answer messages immediately.","Everyone should exercise every day.","You don't have to be rich to travel a lot.","People shouldn't work more than eight hours a day.","You must have a university degree to get a good job."];
+const op=document.getElementById('opinions');
+topics.forEach((t,i)=>op.insertAdjacentHTML('beforeend',`<div class="q"><p class="prompt">${i+1}. ${t}</p><textarea class="text-answer" rows="3" placeholder="I agree / disagree because... Try to use at least 2 modal verbs."></textarea></div>`));
+</script>
+</body></html>
