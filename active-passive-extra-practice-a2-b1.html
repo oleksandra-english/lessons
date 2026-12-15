@@ -78,7 +78,7 @@ renderInputs("e3",["The hotel offers free breakfast to all guests.","Someone has
 renderChoice("e4");
 renderInputs("e5",["The hotel provides towels and toiletries. (make a question)","The payment has been confirmed. (make a question)","The technician is checking the equipment. (make a negative sentence)","The package will be delivered tomorrow. (make a question)","Employees must wear identification badges. (make a negative sentence)","The old computers were replaced last month. (make a question)","The restaurant is preparing our order. (make a question)","The problem has been fixed. (make a negative sentence)"]);
 renderInputs("e6",data.e6.map(x=>x[0]));
-renderChoice("e8"); 
+renderInputs("e8",translations); 
 const translations=["Я зазвичай оплачую рахунки через мобільний застосунок.","Наш рейс затримали через сильний вітер.","Цей готель рекомендують туристам.","Компанія зараз шукає нового дизайнера.","Моє замовлення ще не доставили.","Усі працівники повинні пройти навчання.","Мій брат самостійно встановив нову програму.","Цей документ уже підписали?","Наступного тижня в нашому районі відкриють нову аптеку.","Хтось залишив двері відчиненими.","Цю інформацію не можна публікувати в інтернеті.","Наші сусіди зараз ремонтують квартиру.","Усі платежі перевіряються перед підтвердженням.","Я ще не отримав відповіді від служби підтримки.","Цю проблему потрібно вирішити якомога швидше."];
 document.getElementById("e8q").innerHTML=translations.map((t,i)=>'<div class="q"><p class="prompt">'+(i+1)+'. '+t+'</p><textarea aria-label="Translation '+(i+1)+'"></textarea></div>').join("");
 const e7ids=["e7a","e7b","e7c","e7d","e7e","e7f","e7g","e7h","e7i","e7j","e7k"];
