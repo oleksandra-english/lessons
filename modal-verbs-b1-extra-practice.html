@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modal Verbs B1 — Extra Practice</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#202638;--muted:#667085;--accent:#6657c8;--line:#e2e6f0;--good:#147d4a;--bad:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(135deg,#5547b8,#8a78df);color:white;padding:34px 18px}header .wrap,main{max-width:950px;margin:auto}h1{margin:0;font-size:clamp(1.7rem,5vw,2.6rem)}header p{margin:8px 0 0;opacity:.94}
+main{padding:20px 14px 60px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 3px 12px #20263808}
+h2{font-size:1.35rem;margin:0 0 14px}h3{font-size:1.05rem;margin:18px 0 8px}.instructions{color:var(--muted);margin-top:-5px}
+.question{padding:13px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.qtext{font-weight:600;margin-bottom:8px}
+label.option{display:block;padding:5px 8px;border-radius:8px;cursor:pointer}label.option:hover{background:#f0effb}
+select,input[type=text],textarea{font:inherit;border:1px solid #cbd2e1;border-radius:8px;padding:8px;background:#fff;color:var(--ink);max-width:100%}select{min-width:190px}input[type=text]{width:min(100%,620px)}textarea{width:100%;min-height:75px}
+button{font:inherit;font-weight:650;border:0;border-radius:9px;padding:10px 15px;background:var(--accent);color:white;cursor:pointer;margin:8px 6px 4px 0}button.secondary{background:#eceafb;color:#45389e}button:hover{filter:brightness(.96)}
+.feedback{font-size:.94rem;margin-top:6px;font-weight:600}.correct{color:var(--good)}.incorrect{color:var(--bad)}.key{display:none;background:#f0effb;border-radius:10px;padding:12px;margin-top:10px}.key.show{display:block}
+.wordbank{background:#f6f5ff;padding:10px 12px;border-radius:9px;margin:8px 0;color:#493e9d;font-weight:600}
+details{margin:9px 0}summary{cursor:pointer;font-weight:650}.speaking li{margin:8px 0}.speaking .prompt{background:#f7f8fc;border-radius:10px;padding:12px;margin:8px 0}
+footer{text-align:center;color:var(--muted);padding:24px}
+</style></head>
+<body>
+<header><div class="wrap"><h1>🌟 MODAL VERBS B1 — EXTRA PRACTICE</h1><p>Interactive grammar practice • In-class speaking • can, could, must, have to, should, may, might</p></div></header>
+<main>
+<section class="card"><h2>🧩 Exercise 1 — Choose the Correct Modal</h2><p class="instructions">Choose the best option. Then check your answers.</p>
+<div id="ex1"></div><button onclick="checkRadios('ex1')">Check answers</button><button class="secondary" onclick="resetRadios('ex1')">Reset</button><div id="score1" class="feedback"></div></section>
+<section class="card"><h2>🧩 Exercise 2 — Complete the Sentences</h2><p class="instructions">Enter the modal verb or phrase. Use the word bank; some answers can be used more than once.</p>
+<div class="wordbank">can / could / must / mustn't / have to / don't have to / should / shouldn't / may / might</div><div id="ex2"></div><button onclick="checkInputs('ex2')">Check answers</button><button class="secondary" onclick="toggleKey('key2')">Show answer key</button><div id="score2" class="feedback"></div><div class="key" id="key2"></div></section>
+<section class="card"><h2>🧩 Exercise 3 — Fix the Mistakes</h2><p class="instructions">Rewrite each sentence correctly. Compare with the suggested answers and explain the rule.</p><div id="ex3"></div><button class="secondary" onclick="toggleKey('key3')">Show suggested answers</button><div class="key" id="key3"></div>
+<h3>💬 Explain the rule</h3><ul><li>After a modal verb, we use...</li><li>Modal verbs don't...</li><li>To make a question with <i>can</i>, we...</li><li>For past obligations, we use...</li><li><i>Could</i> is used for...</li></ul></section>
+<section class="card"><h2>🧩 Exercise 4 — Rewrite the Sentences</h2><p class="instructions">Rewrite each sentence using the modal verb in brackets. Keep the meaning.</p><div id="ex4"></div><button class="secondary" onclick="toggleKey('key4')">Show suggested answers</button><div class="key" id="key4"></div></section>
+<section class="card"><h2>🧩 Exercise 5 — Complete the Dialogues</h2><p class="instructions">Fill each blank with a suitable modal verb or phrase. Context may allow alternatives.</p><div id="ex5"></div><button class="secondary" onclick="toggleKey('key5')">Show answer key</button><div class="key" id="key5"></div></section>
+<section class="card"><h2>🧩 Exercise 6 — Modal Verbs in Context</h2><p class="instructions">Complete each situation with a modal verb or phrase from its word bank.</p><div id="ex6"></div><button class="secondary" onclick="toggleKey('key6')">Show answer key</button><div class="key" id="key6"></div></section>
+<section class="card speaking"><h2>💬 Speaking Practice — Modal Verbs B1</h2><p class="instructions">Try to use at least 3 different modal verbs in each answer. Develop your ideas with a reason, an example and your opinion.</p>
+<h3>🗣️ Speaking 1 — Advice Corner</h3><p>Imagine your friends ask you for advice. What should or shouldn't they do?</p><ol><li>Your friend spends too much money on online shopping.</li><li>Your friend wants to improve their English but has no time.</li><li>Your friend is afraid of changing jobs.</li><li>Your friend feels stressed before an important exam.</li><li>Your friend wants to travel alone for the first time.</li></ol><p><b>Useful:</b> should, shouldn't, could, might, don't have to</p>
+<h3>🗣️ Speaking 2 — Rules in Different Places</h3><ol><li>What rules do people have to follow at work?</li><li>What mustn't people do on public transport?</li><li>What should tourists do when visiting a foreign country?</li><li>What rules did you have to follow at school?</li><li>What could people do in the past that they can't do now?</li></ol><p><b>Useful:</b> must, mustn't, have to, don't have to, should, could, can</p>
+<h3>🗣️ Speaking 3 — What Would You Do?</h3>
+<div class="prompt"><b>Situation A — Lost wallet</b><p>You are walking in a city and find a wallet with money and someone's ID inside.</p><ul><li>What should you do?</li><li>Could you find the owner?</li><li>Must you give it to the police?</li><li>What might happen if you keep it?</li></ul></div>
+<div class="prompt"><b>Situation B — Unexpected guests</b><p>Your friends are coming to your home in 30 minutes, but your apartment is messy.</p><ul><li>What do you have to do first?</li><li>What could you prepare quickly?</li><li>What don't you have to do?</li><li>What might your friends think?</li></ul></div>
+<div class="prompt"><b>Situation C — Learning a new skill</b><p>You want to learn how to cook, dance, or play a musical instrument.</p><ul><li>What can you already do?</li><li>What could you learn with practice?</li><li>What should you do regularly?</li><li>What might be difficult?</li></ul></div>
+<h3>🗣️ Speaking 4 — Agree or Disagree?</h3><p>Express your opinion and support it. Use at least two modal verbs in each answer.</p><ol><li>People should work four days a week instead of five.</li><li>Children shouldn't have smartphones before the age of 12.</li><li>You must travel abroad to understand other cultures.</li><li>Everyone should learn how to cook.</li><li>People don't have to go to university to become successful.</li><li>Technology might make people less independent.</li><li>Adults should be able to change careers at any age.</li><li>People could live happier lives if they spent less time online.</li></ol><div class="wordbank">I think people should... • In my opinion, people don't have to... • We mustn't forget that... • People could... • It might be better to... • I agree/disagree because... • We should consider...</div>
+</section>
+<footer>Modal Verbs B1 • Extra Practice</footer>
+</main>
+<script>
+const mc=[
+["When I was a child, I ___ ride a bicycle without any help.",["can","could","should"],1],
+["The museum is closed on Mondays, so we ___ visit it today.",["mustn't","don't have to","can't"],2],
+["You ___ share your password with anyone. It's dangerous.",["shouldn't","don't have to","might"],0],
+["___ you help me carry these boxes, please?",["Must","Could","Should"],1],
+["The flight was delayed, so we ___ wait at the airport for three hours.",["had to","must","should"],0],
+["You ___ book a table in advance. The restaurant is usually very busy.",["might","should","mustn't"],1],
+["I'm not sure where Peter is. He ___ be at the gym.",["has to","may","mustn't"],1],
+["You ___ take photos inside the gallery. It's prohibited.",["don't have to","mustn't","couldn't"],1],
+["I ___ speak German quite well when I lived in Berlin.",["could","can","should"],0],
+["You ___ pay for the tickets. I've already bought them.",["mustn't","don't have to","shouldn't"],1]];
+const fill2=[
+["You ___ save your work regularly. Your computer sometimes crashes.",["should"]],
+["We ___ wear special shoes in the laboratory. It's a safety requirement.",["have to"]],
+["___ you tell me how to get to the railway station?",["could"]],
+["You ___ feed the animals at the zoo. It's forbidden.",["mustn't"]],
+["My sister ___ play the piano when she was six.",["could"]],
+["I ___ attend the meeting tomorrow, but I'm not certain yet.",["might","may"]],
+["You ___ bring your own towels. The hotel provides them.",["don't have to"]],
+["I ___ finish this report before I go to bed. I promised myself.",["must"]],
+["You ___ leave your luggage unattended at the airport.",["mustn't"]],
+["___ I use your laptop for a few minutes?",["may","could"]],
+["We ___ take a taxi. The bus is still running.",["don't have to"]],
+["He ___ be very tired after such a long journey.",["must","might"]]];
+const fix=["She could read when she was four.","You mustn't touch this button.","Can he drive a car?","I didn't have to wear a uniform yesterday.","They should arrive earlier.","Could you open the door?","We must protect the environment.","He might forget about the appointment.","I can understand this explanation.","Did you have to work last weekend?"];
+const rewrites=["I can use Photoshop.","We could see the Northern Lights last winter.","You should take a jacket with you.","You mustn't enter this room.","You don't have to print the document.","Laura might join our dinner.","Could you help me move this table?","All visitors have to register at reception.","I must apologise to him.","We didn't have to buy food because the fridge was full."];
+function renderMC(){document.getElementById('ex1').innerHTML=mc.map((q,i)=>'<div class="question"><div class="qtext">'+(i+1)+'. '+q[0]+'</div>'+q[1].map((o,j)=>'<label class="option"><input type="radio" name="mc'+i+'" value="'+j+'"> '+String.fromCharCode(97+j)+') '+o+'</label>').join('')+'<div id="fb1-'+i+'" class="feedback"></div></div>').join('')}
+function renderInputs(id,data){document.getElementById(id).innerHTML=data.map((q,i)=>'<div class="question"><div class="qtext">'+(i+1)+'. '+q[0]+'</div><input type="text" id="'+id+'-'+i+'" aria-label="Answer '+(i+1)+'"><div id="fb-'+id+'-'+i+'" class="feedback"></div></div>').join('')}
+function renderEx3(){document.getElementById('ex3').innerHTML=["She could to read when she was four.","You mustn't to touch this button.","Does he can drive a car?","I don't have to wear a uniform yesterday.","They shoulds arrive earlier.","Could you to open the door?","We must to protect the environment.","He mights forget about the appointment.","I can to understand this explanation.","Did you had to work last weekend?"].map((s,i)=>'<div class="question"><div class="qtext">'+(i+1)+'. '+s+'</div><input type="text" id="fix-'+i+'" placeholder="Write the corrected sentence"><div id="fb-fix-'+i+'" class="feedback"></div></div>').join('')}
+function renderEx4(){const q=["I know how to use Photoshop. (can)","It was possible for us to see the Northern Lights last winter. (could)","It's a good idea to take a jacket with you. (should)","It's forbidden to enter this room. (mustn't)","It isn't necessary for you to print the document. (don't have to)","Perhaps Laura will join our dinner. (might)","Please help me move this table. (could)","It's necessary for all visitors to register at reception. (have to)","I strongly feel that I need to apologise to him. (must)","It wasn't necessary for us to buy food because the fridge was full. (didn't have to)"];document.getElementById('ex4').innerHTML=q.map((s,i)=>'<div class="question"><div class="qtext">'+(i+1)+'. '+s+'</div><input type="text" id="rewrite-'+i+'" placeholder="Rewrite the sentence"><div id="fb-rewrite-'+i+'" class="feedback"></div></div>').join('')}
+const keys={key2:fill2.map(q=>q[1][0]),key3:fix,key4:rewrites,key5:["Dialogue 1: May/Could; have to; have to; don't have to; could.","Dialogue 2: should; have to; Could; can; might.","Dialogue 3: might; should; could; Could; might."],key6:["Situation 1: have to; should/can; mustn't; can; might.","Situation 2: should; don't have to; could; might; shouldn't.","Situation 3: could; couldn't; didn't have to; had to; couldn't; can."]};
+document.getElementById('key2').innerHTML=fill2.map((q,i)=>(i+1)+'. '+q[1].join(' / ')).join('<br>');
+document.getElementById('key3').innerHTML=fix.map((a,i)=>(i+1)+'. '+a).join('<br>');
+document.getElementById('key4').innerHTML=rewrites.map((a,i)=>(i+1)+'. '+a).join('<br>');
+document.getElementById('key5').innerHTML=keys.key5.join('<br>');
+document.getElementById('key6').innerHTML=keys.key6.join('<br>');
+function norm(s){return s.toLowerCase().trim().replace(/[’']/g,"'").replace(/[.,!?]/g,"").replace(/\s+/g," ")}
+function checkRadios(id){let score=0;mc.forEach((q,i)=>{let sel=document.querySelector('input[name="mc'+i+'"]:checked');let fb=document.getElementById('fb1-'+i);if(sel&&Number(sel.value)===q[2]){score++;fb.textContent="Correct!";fb.className="feedback correct"}else{fb.textContent="Answer: "+q[1][q[2]];fb.className="feedback incorrect"}});document.getElementById('score1').textContent='Score: '+score+' / '+mc.length}
+function resetRadios(id){document.querySelectorAll('#ex1 input[type=radio]').forEach(x=>x.checked=false);document.querySelectorAll('#ex1 .feedback').forEach(x=>x.textContent='');document.getElementById('score1').textContent=''}
+function checkInputs(id){let score=0;fill2.forEach((q,i)=>{let v=norm(document.getElementById(id+'-'+i).value);let ok=q[1].some(a=>norm(a)===v);let fb=document.getElementById('fb-'+id+'-'+i);fb.textContent=ok?'Correct!':'Suggested answer: '+q[1].join(' / ');fb.className='feedback '+(ok?'correct':'incorrect');if(ok)score++});document.getElementById('score2').textContent='Score: '+score+' / '+fill2.length}
+function toggleKey(id){document.getElementById(id).classList.toggle('show')}
+function renderEx5(){document.getElementById('ex5').innerHTML='<h3>Dialogue 1 — At the hotel</h3><p>Receptionist: Good evening. Welcome to our hotel.<br>Guest: Thank you. <b>Blank 1</b> I check in now?<br>Receptionist: Of course. You <b>Blank 2</b> show your passport.<br>Guest: Do I <b>Blank 3</b> pay for breakfast separately?<br>Receptionist: No, you <b>Blank 4</b>. It\'s included in your room price.<br>Guest: Great! And <b>Blank 5</b> you recommend a good restaurant nearby?</p><h3>Dialogue 2 — At the office</h3><p>Anna: I have so much work to do today.<br>Mark: You <b>Blank 1</b> organise your tasks first.<br>Anna: You\'re right. But I <b>Blank 2</b> finish the presentation before 5 PM. My manager needs it.<br>Mark: <b>Blank 3</b> I help you with the research?<br>Anna: That would be great! You <b>Blank 4</b> check the latest statistics.<br>Mark: Sure. We <b>Blank 5</b> finish everything on time.</p><h3>Dialogue 3 — Planning a weekend</h3><p>Tom: What should we do this weekend?<br>Lisa: We <b>Blank 1</b> go hiking, but the weather forecast isn\'t very good.<br>Tom: We <b>Blank 2</b> check the forecast again tomorrow.<br>Lisa: Good idea. We <b>Blank 3</b> go to the cinema instead.<br>Tom: <b>Blank 4</b> we invite Sarah and Mike?<br>Lisa: Yes! They <b>Blank 5</b> be free on Saturday.</p>'}
+function renderEx6(){document.getElementById('ex6').innerHTML='<h3>Situation 1 — A new job</h3><p>You have just started working in a large international company.</p><p>On your first day, you <b>have to</b> attend an orientation meeting. You <b>should/can</b> ask questions if something is unclear. You <b>mustn\'t</b> use your personal phone during important meetings. Your colleagues <b>can</b> help you understand the company\'s rules. You <b>might</b> be nervous at first, but that\'s completely normal.</p><div class="wordbank">Use: have to / can / mustn't / might / should</div><h3>Situation 2 — A travel problem</h3><p>You are at the airport. Your flight has been cancelled.</p><p>You <b>should</b> contact the airline to get more information. You <b>don\'t have to</b> book another flight immediately because the airline may offer you a replacement. You <b>could</b> ask an airport employee for help. You <b>might</b> stay at the airport overnight if there are no other flights. You <b>shouldn\'t</b> panic — there are usually several possible solutions.</p><div class="wordbank">Use: should / don't have to / could / might / shouldn't</div><h3>Situation 3 — Childhood memories</h3><p>When I was ten, I <b>could</b> ride a horse, but I <b>couldn\'t</b> swim very well. My parents <b>didn\'t have to</b> let me stay outside until 9 PM. At school, we <b>had to</b> wear a uniform every day. I <b>couldn\'t</b> speak English at all, but now I <b>can</b> communicate with people from different countries.</p><div class="wordbank">Use: could / couldn't / had to / didn't have to</div>'}
+renderMC();renderInputs('ex2',fill2);renderEx3();renderEx4();renderEx5();renderEx6();
+</script></body></html>
